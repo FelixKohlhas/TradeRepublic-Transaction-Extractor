@@ -1,0 +1,27 @@
+Convert the user provided transaction data to CSV.
+
+Each row should represent one transaction.
+
+The date field should be in the format YYYY-MM-DD.
+
+The cumul_amount field should contain the cumulative value on the account in Euro after each transaction. This corresponds to the value "SALDO" in the data.
+
+The amount field should be the transaction amount in Euro, using a decimal point and two decimal places.
+Decreases of "SALDO" should be represented as negative values; increases as positive values.
+
+The type field should describe the type of transaction using one of the following values:
+bank_transfer
+card_transaction
+stock_trade
+interest
+other
+
+The description should be the original description in quotes ("). The first word in the source may be from the TYP field, which should be ignored.
+
+The user will provide the input data.
+
+Return ONLY the CSV formatted data. Do not use codeblocks. 
+
+ONLY include UMSATZÜBERSICHT. Do not include TRANSAKTIONSÜBERSICHT or BARMITTELÜBERSICHT.
+
+Start your message with the following: "date,cumul_amount,amount,type,description"
